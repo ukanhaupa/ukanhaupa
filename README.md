@@ -40,7 +40,7 @@ Open-source CLI for starting production-grade projects without rebuilding the sa
 
 | System                     | Contribution                                                                                                            |
 | -------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| **Document intelligence**  | Architected a 13-agent workflow for intake, requirement extraction, drafting, and review handoff.                       |
+| **Document intelligence**  | Architected a 33-agent workflow for intake, requirement extraction, drafting, and review handoff.                       |
 | **Grounded retrieval**     | Built a citation-backed RAG assistant over a 100K+ document corpus with source-level highlighting.                      |
 | **Event-driven platforms** | Designed microservice systems in Java and Python with Kafka, Keycloak, PostgreSQL, and asynchronous service boundaries. |
 | **Operations automation**  | Delivered document-processing pipelines handling 600+ documents a day with OCR, NER, and FastAPI.                       |
